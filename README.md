@@ -70,7 +70,7 @@
 | [MP01. Airline Satisfaction](https://github.com/Park-da-in/aivle-mp01-airline-satisfaction) | 항공사 고객 만족도 예측 및 모델 성능 개선 | ML, DL, Fine-tuning |
 | [MP02. Shopping AI Agent](https://github.com/Park-da-in/aivle-mp02-shopping-ai-agent) | RAG 기반 쇼핑몰 고객 서비스 AI Agent | LangGraph, ChromaDB, RAG |
 | [MP03. AI Lecture Agent](https://github.com/Park-da-in/aivle-mp03-ai-lecture-agent) | PDF 기반 강의 영상 자동 제작 Agent | Multimodal AI, TTS, FFmpeg |
-| MP04. Bookworm | 생성형 AI 표지 생성 및 도서관리 서비스 | React, OpenAI, REST API |
+| [MP04. Bookworm](https://github.com/Park-da-in/miniproj-45) | 생성형 AI 표지 생성 및 도서관리 서비스 | React, OpenAI, REST API |
 
 ### University Projects
 

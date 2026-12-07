@@ -105,7 +105,7 @@
 ## 📫 Contact & Portfolio
 
 - GitHub: [Park-da-in](https://github.com/Park-da-in)
-- Notion Portfolio: [Portfolio Workspace]([https://app.notion.com/p/Portfolio-Workspace-41d7211b16e48051bbaae6522fd47f5f](https://app.notion.com/p/42a7211b16e480ff966af55821d492a1))
+- Notion Portfolio: [Portfolio Workspace](https://app.notion.com/p/42a7211b16e480ff966af55821d492a1)
 - Email: 020604pdi@gmail.com
 
 ---
